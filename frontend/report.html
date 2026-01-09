@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Report Issue - CivicLens AI</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body class="bg-light">
+
+    <header>
+        <nav>
+            <div class="logo">CiviLens AI</div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="report.html" class="active">Report Issue</a></li>
+                <li><a href="admin.html">Admin</a></li>
+                 <li><a href="">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="form-page-wrapper">
+        <div class="container-small">
+            <div class="form-header">
+                <h1>Report a Civic Issue</h1>
+                <p>Provide accurate information to help authorities address the issue effectively.</p>
+            </div>
+
+            <form id="reportForm" class="report-form">
+                <div class="form-section">
+                    <h3>Personal Information</h3>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>Full Name *</label>
+                            <input type="text" id="userName" placeholder="Enter your full name" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Email Address *</label>
+                            <input type="email" id="userEmail" placeholder="Enter your email" required>
+                        </div>
+                    </div>
+
+                    <h3>Complaint Details</h3>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>City *</label>
+                            <select id="cityInput" required>
+                                <option value="" disabled selected>Select city</option>
+                                <option>Mumbai</option>
+                                <option>Delhi</option>
+                                <option>Bangalore</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label>Issue Category *</label>
+                            <select id="categoryInput" required>
+                                <option value="" disabled selected>Select category</option>
+                                <option>Pothole</option>
+                                <option>Garbage/Waste</option>
+                                <option>Water Leakage</option>
+                                <option>Street Light</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Issue Description *</label>
+                        <textarea id="descInput" rows="4" placeholder="Describe the issue in detail..." required></textarea>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Upload Image (Optional)</label>
+                        <input type="file" id="fileInput">
+                    </div>
+                </div>
+
+                <button type="submit" class="btn-submit">Submit Complaint</button>
+            </form>
+        </div>
+    </main>
+    <script src="report.js"></script>
+</body>
+</html>

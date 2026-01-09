@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <title>CivicLens AI | Admin</title>
+</head>
+<body class="admin-body">
+    <nav class="navbar">
+        <div class="logo">CivicLens AI</div>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="report.html">Report Issue</a>
+             <a href="admin.html" class="active-tab">Admin</a>
+            <a href="#">Contact</a>
+           
+        </div>
+    </nav>
+
+    <main class="dashboard-container">
+        <header class="admin-header">
+            <div>
+                <h1>Admin Dashboard</h1>
+                <p>AI-powered analytics and complaint management for authorities.</p>
+            </div>
+            <div class="city-selector">
+                <select>
+                    <option>All Cities</option>
+                </select>
+            </div>
+        </header>
+
+        <div class="stats-row">
+            <div class="stat-card">
+                <div><span>Total Complaints</span><h2 id="totalCount">6</h2></div>
+                <div class="stat-icon gray">📊</div>
+            </div>
+            <div class="stat-card">
+                <div><span>High Priority</span><h2 class="red-text" id="highPriority">3</h2></div>
+                <div class="stat-icon red">⚠️</div>
+            </div>
+            <div class="stat-card">
+                <div><span>Avg. AI Severity</span><h2>6.8</h2></div>
+                <div class="stat-icon blue">🧠</div>
+            </div>
+            <div class="stat-card">
+                <div><span>Resolution Rate</span><h2 class="green-text">33%</h2></div>
+                <div class="stat-icon green">📈</div>
+            </div>
+        </div>
+
+        <div class="main-layout">
+            <aside class="card category-card">
+                <h3>Category Breakdown</h3>
+                <p class="sub-text">Complaints by issue type</p>
+                <div id="categoryContainer" class="category-list">
+                    </div>
+            </aside>
+
+            <section class="complaints-section">
+                <h3>Recent Complaints</h3>
+                <p class="sub-text">Latest submissions requiring attention</p>
+                <div id="complaintsList" class="complaints-list">
+                    </div>
+            </section>
+        </div>
+    </main>
+    <script src="admin.js"></script>
+</body>
+</html>
